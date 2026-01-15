@@ -1,0 +1,22 @@
+# ログファイル
+logs/
+*.log
+
+# 実行時生成ファイル
+sync-state.json
+
+# ユーザー固有の設定
+obsidian-sync-config.json
+
+# Claude設定
+.claude/
+
+# macOS
+.DS_Store
+
+# エディタ
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
