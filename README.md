@@ -94,7 +94,3 @@ OBSIDIAN_DIR="/your/obsidian/vault/path"
 - **Blacklist mode** (default): Syncs all projects except those in the blacklist
 - **Whitelist mode**: Only syncs projects in the whitelist
 - Supports wildcard patterns (`*`)
-
-## License
-
-MIT
